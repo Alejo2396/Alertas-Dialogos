@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal|center_vertical"
+    android:padding="24dp"
+    android:background="@drawable/fondo">
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="80dp" />
+
+    <Button
+        android:id="@+id/btnToast"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mostrar toast corta duración"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnToastLargo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mostrar toast larga duración"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnAlerta1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mostrar alerta con botón Ok"
+        android:layout_marginBottom="16dp" />
+
+    <Button
+        android:id="@+id/btnAlertaBotones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Mostrar alerta con botón ok y cancelar"
+        android:layout_marginBottom="30dp" />
+
+    <TextView
+        android:id="@+id/postit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="hacer un toast para avisar que se seleccionó"
+        android:textSize="14sp"
+        android:background="#FFF59D"
+        android:padding="10dp"
+        android:layout_marginTop="10dp"
+        android:elevation="4dp"/>
+</LinearLayout>
